@@ -1,0 +1,28 @@
+# Ignore common system files
+.DS_Store
+Thumbs.db
+
+# PHP / Composer
+/vendor/
+composer.lock
+
+# Environment files
+.env
+
+# IDE / Editor directories
+.vscode/
+.idea/
+
+# XAMPP specific (if you use it inside workspace)
+logs/
+tmp/
+
+# Node modules (in case you add front-end tooling later)
+node_modules/
+
+# Backup files
+*.bak
+*.log
+
+# Images or uploads you don't want to track
+img/
